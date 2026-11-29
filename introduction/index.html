@@ -3,69 +3,103 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Page Title</title>
-<link rel="stylesheet" href="css/flexbox.css?version=0.1">
+<title>Yumi's Personal Profile</title>
+<link rel="stylesheet" href="css/flexbox.css?version=6.7">
 </head>
 <body>
 
-<header>
-  <p>Personal Profile</p>
-  <h1>Yumika Yvhon Deocampo</h1>
-</header>
+<div class="page">
 
-<section>
-  <h2>About Me</h2>
-  <hr>
-  <p>I love esnupi</p>
-</section>
+  <nav class="navbar">
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#hobbies">Hobbies</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+    </ul>
+  </nav>
 
-<section>
-  <h2>Education &amp; Achievements</h2>
-  <hr>
-  <p><em>...</em></p>
-</section>
+  <div class="container">
 
-<section>
-  <h2>IT Experience</h2>
-  <hr>
-  <p><em>...</em></p>
-</section>
+    <div class="top" id="top">
+      <h1>welcome to my personal profile webpage!</h1>
+    </div>
 
-<section>
-  <h2>Hobbies &amp; Interests</h2>
-  <hr>
-  <p><em>...</em></p>
-</section>
+    <div class="welcome">
+      <p>welcome to my personal profile web page!</p>
+    </div>
 
-<section>
-  <h2>Goals in Life / Dream</h2>
-  <hr>
-  <p><em>...</em></p>
-</section>
+    <div class="main">
 
-<section>
-  <h2>Picture Gallery</h2>
-  <hr>
-  <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="esnupi">
-</section>
+      <div class="intro">
 
-<h1>flex-wrap: wrap</h1>
+        <div class="profile" id="profile">
+          <img class="profile-pic" src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="profile pic">
+          <h2 class="profile-name">Yumika Yvhon Deocampo</h2>
+        </div>
 
-<p>flex-wrap: wrap; specifies that the flex items will wrap if necessary:</p>
+        <div class="about" id="about">
+          <div class="about-box">
+            <h2>About Me</h2>
+            <p>Hi! I'm Yumika</p>
+          </div>
+        </div>
 
-<div class="container">
-  <div>1</div>
-  <div>2</div>
-  <div>3</div>  
-  <div>4</div>
-  <div>5</div>
-  <div>6</div>  
-  <div>7</div>
-  <div>8</div>
-  <div>9</div>  
+      </div>
+
+      <div class="education" id="education">
+        <h2>Education &amp; Achievements</h2>
+
+        <article class="edu">
+          <h3>BS in Computer Science, specialized in Cybersecurity and Forensics</h3>
+          <p class="school">Asia Pacific College</p>
+          <p class="years">Present · 2nd Year</p>
+        </article>
+
+        <article class="edu">
+          <h3>Senior High School – STEM-IT</h3>
+          <p class="school">Asia Pacific College</p>
+          <p class="years">2023 - 2025</p>
+        </article>
+      </div>
+
+      <div class="experience" id="experience">
+        <h2>IT Experience</h2>
+        <p><em>...</em></p>
+      </div>
+
+      <div class="hobbies" id="hobbies">
+        <h2>Hobbies &amp; Interests</h2>
+        <ul>
+          <li>Playing Video Games</li>
+          <li>Collecting Calico Critters</li>
+          <li>Watching Series</li>
+          <li>Listening to Music</li>
+          <li>Cooking &amp; Baking</li>
+        </ul>
+      </div>
+
+      <div class="goals" id="goals">
+        <h2>Goals in Life / Dream</h2>
+        <p><em>...</em></p>
+      </div>
+
+      <div class="gallery" id="gallery">
+        <h2>Picture Gallery</h2>
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 1" referrerpolicy="no-referrer" loading="lazy">
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 2" referrerpolicy="no-referrer" loading="lazy">
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 3" referrerpolicy="no-referrer" loading="lazy">
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 4" referrerpolicy="no-referrer" loading="lazy">
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 5" referrerpolicy="no-referrer" loading="lazy">
+        <img src="https://i.pinimg.com/1200x/a1/eb/6e/a1eb6e5f2f3a7e951cbcd1332ee30da7.jpg" alt="Photo 6" referrerpolicy="no-referrer" loading="lazy">
+      </div>
+
+    </div>
+
+  </div>
+
 </div>
-
-<p>Try resizing the browser window!</p>
 
 </body>
 </html>
