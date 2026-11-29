@@ -89,8 +89,8 @@ body {
   padding: 14px;
 }
 
-.top    { order: -2; }                   /* 1. BANNER */
-.navbar { order: -1; }                   /* 2. NAVIGATION */
+.top    { order: -2; }                  
+.navbar { order: -1; }                  
 
 .navbar {
   position: sticky;
@@ -292,9 +292,8 @@ h1 {
 }
 
 .top h1 { font-size: clamp(0.85rem, 2.3vw, 1.1rem); }
-.top::after { display: none; }   /* may Snoopy na sa banner; burahin para ibalik */
+.top::after { display: none; }   
 
-/* tinanggal na ang "welcome" banner */
 .welcome { display: none; }
 
 /* titles */
@@ -443,7 +442,6 @@ em {
   .main > .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* phone */
 @media (max-width: 640px) {
   :root { --lace-w: 14px; }
 
