@@ -266,7 +266,7 @@ li {
 .main > .sec:nth-child(even) { background-color: #ffeef5; }
 
 .main > .sec:not(.about-page),
-.connect .btns {
+.contact .btns {
   border: 2px solid #fff;
   border-radius: 18px;
   box-shadow: 0 0 0 1px #f5cddb, 0 0 12px rgba(245, 205, 219, 0.35);
@@ -529,7 +529,7 @@ li {
   border-color: var(--box-border);
 }
 
-/* CARDS (journey, skills, goals) */
+/* CARDS (education, skills, goals) */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
 
 .card {
@@ -598,7 +598,7 @@ li {
   border-radius: 12px;
 }
 
-.journey .years { color: var(--berry); background: var(--pink-soft); border: 1px solid var(--box-border); }
+.education .years { color: var(--berry); background: var(--pink-soft); border: 1px solid var(--box-border); }
 
 .goals .years { color: #fff; background: var(--berry); }
 .goals .card:nth-child(2) .years { background: var(--pink-deep); }
@@ -820,8 +820,8 @@ li {
   .gal-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-/* CONNECT */
-.connect .btns {
+/* CONTACT */
+.contact .btns {
   width: 100%;
   max-width: 560px;
   margin: 0 auto;
@@ -832,7 +832,7 @@ li {
   outline-offset: -6px;
 }
 
-.connect .btn { padding: 10px 26px; font-size: 1rem; }
+.contact .btn { padding: 10px 26px; font-size: 1rem; }
 
 /* RIGHT SIDEBAR (music + calendar) */
 .side {
