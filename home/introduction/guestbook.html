@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yumi's personal web profile: BS Computer Science student, hobbies, skills, goals and gallery.">
+<meta name="theme-color" content="#f0b3bb">
+<title>Guestbook | Yumi's Profile</title>
+<script src="js/theme.js?version=26"></script>
+<link rel="stylesheet" href="css/main.css?version=41">
+<link rel="stylesheet" href="css/guestbook.css?version=19">
+<link rel="stylesheet" href="css/lace-gallery.css?version=1">
+<link rel="stylesheet" href="css/mobile.css?version=1">
+<link rel="stylesheet" href="css/mobile-plain-bg.css?version=1">
+<link rel="stylesheet" href="css/mobile-no-boxes.css?version=1">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="page subpage">
+
+  <nav class="navbar" aria-label="Main">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="journey.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="goals.html">Goals</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="guestbook.html" class="is-active" aria-current="page">Guestbook</a></li>
+    </ul>
+  </nav>
+
+  <main class="guestbook-page" id="main">
+    <img src="img/mado.png" alt="" class="guestbook-maid guestbook-madoka" onerror="this.remove()">
+    <img src="img/homu.png" alt="" class="guestbook-maid guestbook-homura" onerror="this.remove()">
+    <div class="guestbook-layout" id="guestbook-app">
+      <img src="img/melopen.png" alt="" class="guestbook-melo-pen" onerror="this.remove()">
+
+      <section class="guestbook-form-box"><div class="guestbook-box-inner">
+        <h2>sign my guestbook</h2>
+        <p class="guestbook-form-note">Thanks for visiting! Leave a message below.</p>
+        <form id="guestbook-form" novalidate>
+          <label for="guestbook-name">name</label>
+          <input id="guestbook-name" name="name" type="text" maxlength="40" required>
+          <label for="guestbook-website">website <span>optional</span></label>
+          <input id="guestbook-website" name="website" type="url" maxlength="300" placeholder="https://">
+          <label for="guestbook-message">message</label>
+          <textarea id="guestbook-message" name="message" maxlength="1000" required></textarea>
+          <div class="guestbook-character-count"><span id="guestbook-character-count">0</span> / 1000</div>
+          <button type="submit" id="guestbook-submit">sign guestbook</button>
+        </form>
+        <div class="guestbook-form-status" id="guestbook-form-status" role="status"></div>
+      </div></section>
+
+      <section class="guestbook-messages-box">
+        <img src="assets/images/icons/bow.gif" alt="" class="guestbook-top-bow" onerror="this.remove()">
+        <div class="guestbook-box-inner">
+          <div class="guestbook-messages-heading">
+            <h2>messages &#9825;</h2>
+            <p>messages: <span id="guestbook-count">0</span></p>
+          </div>
+          <div class="guestbook-messages" id="guestbook-messages">
+            <div class="guestbook-loading">opening the guestbook . . &#9825;</div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+</div>
+
+<div id="context_menu"><ul><li>/ᐠ っ˕ -｡マ ♡</li></ul></div>
+<script>
+  const menu = document.getElementById("context_menu");
+  document.addEventListener("contextmenu", e => {
+    e.preventDefault();
+    menu.style.display = "block";
+    menu.style.top = e.pageY + 5 + "px";
+    menu.style.left = e.pageX + 5 + "px";
+  });
+  document.addEventListener("mousedown", e => { if (e.button < 2) setTimeout(() => menu.style.display = "none", 100); });
+  document.onkeydown = e => {
+    const k = e.keyCode;
+    if (k === 123 || (e.ctrlKey && e.shiftKey && (k === 73 || k === 74)) || (e.ctrlKey && k === 85)) return false;
+  };
+</script>
+<script src="js/guestbook.js?version=4"></script>
+<script src="js/nav-glow.js?version=1"></script>
+<script src="js/cursor-trail.js?version=2.0"></script>
+</body>
+</html>

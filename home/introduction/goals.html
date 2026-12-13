@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Yumi's personal web profile: BS Computer Science student, hobbies, skills, goals and gallery.">
+<meta name="theme-color" content="#f0b3bb">
+<title>Goals | Yumi's Profile</title>
+<script src="js/theme.js?version=26"></script>
+<link rel="stylesheet" href="css/main.css?version=41">
+<style>
+
+.subpage .main > .sec.goals { display: flex; flex-direction: column; justify-content: center; }
+.goals .cards { display: flex; flex-direction: column; gap: 20px; width: 100%; max-width: 820px; margin: 0 auto; }
+.goals .card { display: grid; grid-template-columns: 150px minmax(0, 1fr); align-content: center; align-items: center; column-gap: 24px; min-height: 130px; padding: 22px 30px; text-align: left; }
+.goals .card .years { grid-row: 1 / span 2; justify-self: stretch; margin: 0; padding: 10px; text-align: center; font-size: .9rem; }
+.goals .card h3 { grid-column: 2; margin: 0; font-size: 1.5rem; }
+.goals .card p { grid-column: 2; margin-top: 8px; font-size: 1.05rem; }
+@media (max-width: 600px) {
+  .goals .card { grid-template-columns: minmax(0, 1fr); justify-items: center; text-align: center; row-gap: 10px; padding: 20px; }
+  .goals .card .years { grid-row: auto; justify-self: center; padding: 6px 16px; }
+  .goals .card h3, .goals .card p { grid-column: 1; margin-top: 0; }
+}
+</style>
+<link rel="stylesheet" href="css/mobile.css?version=1">
+<link rel="stylesheet" href="css/mobile-plain-bg.css?version=1">
+<link rel="stylesheet" href="css/mobile-no-boxes.css?version=1">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<div class="page subpage">
+
+  <nav class="navbar" aria-label="Main">
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="hobbies.html">Hobbies</a></li>
+      <li><a href="journey.html">Education</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="goals.html" class="is-active" aria-current="page">Goals</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="resources.html">Resources</a></li>
+      <li><a href="guestbook.html">Guestbook</a></li>
+    </ul>
+  </nav>
+
+  <div class="container">
+
+    <div class="main" id="main">
+
+      <div class="sec goals" id="goals">
+        <h2>Goals</h2>
+        <p class="lead">Where I'm headed next.</p>
+        <div class="cards">
+          <div class="card"><span class="years">Short term</span><h3>Pass my subjects</h3><p>Keep my grades up and submit projects on time.</p></div>
+          <div class="card"><span class="years">Learning</span><h3>Improve my technical skills</h3></div>
+          <div class="card"><span class="years">Long term</span><h3>Work in cybersecurity</h3><p>Get a stable job in the tech industry.</p></div>
+        </div>
+      </div>
+
+    </div>
+
+    <aside class="side">
+      <div class="rs-outer">
+        <div class="rs-inner">
+
+          <div class="rs-box">
+            <div class="rs-cover"><img id="miniCover" src="cover.jpg" alt="" onerror="this.style.display='none'"></div>
+            <div class="rs-song">
+              <b class="track-artist" id="miniSongArtist"></b>
+              <span class="track-title" id="miniSongTitle"></span>
+            </div>
+            <div class="musiccontrols">
+              <button id="prevBtn" type="button" aria-label="Previous">&#9198;</button>
+              <button id="playBtn" type="button" aria-label="Play">&#9654;</button>
+              <button id="nextBtn" type="button" aria-label="Next">&#9197;</button>
+              <button id="expandBtn" type="button" title="playlists" aria-label="Open playlists">&#9825;</button>
+            </div>
+            <audio id="audioPlayer" preload="auto"></audio>
+            <div style="position:fixed;left:-9999px;top:0;width:200px;height:200px;overflow:hidden;" aria-hidden="true"><div id="ytPlayer"></div></div>
+          </div>
+
+          <div class="widget today-widget">
+            <div class="cal">
+              <div class="cal-head">
+                <button class="cal-nav" id="calPrev" type="button" aria-label="Previous month">&#8249;</button>
+                <span id="calTitle"></span>
+                <button class="cal-nav" id="calNext" type="button" aria-label="Next month">&#8250;</button>
+              </div>
+              <div class="cal-grid" id="calGrid"></div>
+            </div>
+          </div>
+
+          <div class="rs-box linkbox">
+            <div class="link-lace"></div>
+            <div class="link-title">&#9825; links &#9825;</div>
+            <div class="link-frame">
+              <a class="link-btn" href="https://github.com/euimi" target="_blank" rel="noopener">GitHub</a>
+              <a class="link-btn pink" href="https://www.linkedin.com/in/yumika-deocampo-a15758288/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="link-btn" href="https://www.instagram.com/mwiulio/" target="_blank" rel="noopener">Instagram</a>
+              <a class="link-btn pink" href="mailto:ybdeocampo@student.apc.edu.ph">Email</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </aside>
+
+  <div id="musicLightbox">
+    <div class="musicPopup">
+      <button id="closeMusicPopup" type="button" aria-label="Close">&#9825;</button>
+      <div class="musicPopupTitle">playlists &#9825;</div>
+      <div class="musicPopupContent">
+        <div id="playlistPage"><div class="playlistGrid" id="playlistGrid"></div></div>
+        <div id="songPage" style="display:none;">
+          <button id="backToPlaylists" type="button">&#9825; back</button>
+          <div class="playlistHeader">
+            <img id="selectedPlaylistCover" src="" alt="">
+            <div>
+              <div class="selectedPlaylistTitle" id="selectedPlaylistTitle"></div>
+              <div class="selectedPlaylistCaption" id="selectedPlaylistCaption"></div>
+            </div>
+          </div>
+          <div class="songList" id="songList"></div>
+          <div class="playerBottom">
+            <div class="popupControls">
+              <button id="popupPrevBtn" type="button">&#9198;</button>
+              <button id="popupPlayBtn" type="button">&#9654;</button>
+              <button id="popupNextBtn" type="button">&#9197;</button>
+            </div>
+            <div class="progressWrap">
+              <span id="currentTime">0:00</span>
+              <input type="range" id="progressBar" value="0" min="0" max="100">
+              <span id="durationTime">0:00</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+
+</div>
+
+<script src="js/main.js?version=10.0"></script>
+<script src="js/nav-glow.js?version=1"></script>
+<script src="js/cursor-trail.js?version=2.0"></script>
+</body>
+</html>
