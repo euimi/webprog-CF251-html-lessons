@@ -1,0 +1,28 @@
+@media (max-width: 640px) {
+  .main > .sec,
+  .about-frame,
+  .hb-board,
+  .gal-frame,
+  .guestbook-layout,
+  .resources-layout,
+  .resources-layout .guestbook-messages-box,
+  .page > .lace.main {
+    border: 0 !important;
+    border-image: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+    outline: 0 !important;
+    border-radius: 0 !important;
+  }
+  .resources-layout .guestbook-box-inner { border: 0 !important; padding: 0 !important; }
+  .page .guestbook-page .resources-layout { padding: 8px 4px !important; }
+  .resources-layout .guestbook-top-bow { display: none; }
+  html[data-theme="dark"] .main > .sec,
+  html[data-theme="dark"] .about-frame,
+  html[data-theme="dark"] .hb-board,
+  html[data-theme="dark"] .gal-frame,
+  html[data-theme="dark"] .guestbook-layout,
+  html[data-theme="dark"] .resources-layout .guestbook-messages-box {
+    background: transparent !important; border-image: none !important; outline: 0 !important;
+  }
+}

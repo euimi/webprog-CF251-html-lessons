@@ -1,0 +1,20 @@
+html .guestbook-form-box,
+html .guestbook-messages-box,
+html .guestbook-reply,
+html .guestbook-entry {
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border.png") 7 fill round;
+  background-clip: padding-box;
+  outline: 0;
+}
+html[data-theme="dark"] .guestbook-form-box,
+html[data-theme="dark"] .guestbook-messages-box,
+html[data-theme="dark"] .guestbook-reply,
+html[data-theme="dark"] .guestbook-entry {
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border-dark.png") 7 fill round;
+  background: #2a282b;
+  background-clip: padding-box;
+  outline: 0;
+}
+html .guestbook-entry { background-color: #fffafd; }

@@ -1,0 +1,110 @@
+html .lace {
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border.png") 7 fill round;
+}
+html[data-theme="dark"] .lace {
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border-dark.png") 7 fill round;
+}
+
+html .lace.main {
+  border: 14px solid transparent;
+  border-image: url("../assets/images/borders/lace-border.png") 7 fill round;
+}
+html[data-theme="dark"] .lace.main {
+  border: 14px solid transparent;
+  border-image: url("../assets/images/borders/lace-border-dark.png") 7 fill round;
+}
+
+html .lace.main > .inner {
+  padding: 22px 22px 26px;
+  scrollbar-width: none;
+}
+html .lace.main > .inner::-webkit-scrollbar { display: none; }
+
+html #grid { gap: 14px; align-content: start; }
+
+html #grid > .card {
+  position: relative;
+  top: 0;
+  padding: 6px 6px 7px;
+  background: #fffafd;
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border.png") 7 fill round;
+  transition: transform .28s ease;
+}
+html #grid > .card:nth-child(odd)  { transform: rotate(-1.2deg); }
+html #grid > .card:nth-child(even) { transform: rotate(1.2deg); }
+html #grid > .card:hover,
+html #grid > .card:focus-visible {
+  top: 0;
+  transform: rotate(0) translateY(-4px) scale(1.03);
+  z-index: 2;
+}
+
+html #grid > .card .frame { border: 1px solid #f0d3df; background: #fff7fa; }
+html #grid > .card .frame img { filter: saturate(.72); transition: filter .4s ease; }
+html #grid > .card:hover .frame img,
+html #grid > .card:focus-visible .frame img { filter: saturate(1); }
+
+html[data-theme="dark"] #grid > .card {
+  background: #2a282b;
+  border: 9px solid transparent;
+  border-image: url("../assets/images/borders/lace-border-dark.png") 7 fill round;
+  outline: 0;
+}
+html[data-theme="dark"] #grid > .card .frame { border-color: #4d484e; background: #2a282b; }
+
+@media (max-width: 900px) { html #grid { gap: 12px; } }
+@media (max-width: 640px) { html .lace.main > .inner { padding: 16px 14px 20px; } }
+@media (prefers-reduced-motion: reduce) {
+  html #grid > .card:nth-child(odd), html #grid > .card:nth-child(even) { transform: none; }
+}
+
+html .lace,
+html[data-theme="dark"] .lace,
+html #grid > .card,
+html[data-theme="dark"] #grid > .card {
+  background-clip: padding-box;
+}
+
+html .pfp,
+html[data-theme="dark"] .pfp,
+html[data-theme="dark"] .lace.side .pfp {
+  padding: 5px;
+  border: 9px solid transparent;
+  border-radius: 0;
+  outline: 0;
+  box-shadow: none;
+  background-clip: padding-box;
+}
+html .pfp {
+  background-color: #fffafd;
+  border-image: url("../assets/images/borders/lace-border.png") 7 fill round;
+}
+html[data-theme="dark"] .pfp,
+html[data-theme="dark"] .lace.side .pfp {
+  background-color: #2a282b;
+  border-image: url("../assets/images/borders/lace-border-dark.png") 7 fill round;
+}
+
+:root {
+  --c-default:  url("../assets/cursors/default-0.png") 0 0, auto;
+  --c-pointer:  url("../assets/cursors/pointer-0.png") 0 0, pointer;
+  --c-text:        url("../assets/cursors/text.cur") 5 8, text;
+  --c-not-allowed: url("../assets/cursors/not-allowed.cur") 0 0, not-allowed;
+}
+html, body { cursor: var(--c-default); }
+
+html a, html button, html summary, html label, html select, html [role="button"],
+html input[type="button"], html input[type="submit"], html input[type="range"],
+html .card, html .sp-row, html .sp-ctrl button, html .theme-toggle,
+html #tabs button, html #filters button, html #back, html #spBar,
+html .lb-nav, html .lb-close, html .home { cursor: var(--c-pointer); }
+
+html input[type="text"], html input[type="email"], html input[type="search"],
+html input[type="url"], html textarea { cursor: var(--c-text); }
+
+html button:disabled, html .sp-row:disabled, html [aria-disabled="true"] { cursor: var(--c-not-allowed); }
+
+@media (hover: none) { html, body, html * { cursor: auto; } }

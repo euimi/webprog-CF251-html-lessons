@@ -1,0 +1,6 @@
+@media (max-width: 640px) {
+  body { background-image: none !important; background-color: #fff5f8 !important; }
+  .page:not(.side-area) { background-image: none !important; background-color: #fff5f8 !important; }
+  html[data-theme="dark"] body { background-image: none !important; background-color: #1f1e20 !important; }
+  html[data-theme="dark"] .page:not(.side-area) { background: #1f1e20 !important; }
+}
