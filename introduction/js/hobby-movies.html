@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Movies &amp; Series | Yumi's Profile</title>
+<script src="js/theme.js?version=26"></script>
+<link rel="stylesheet" href="css/movies.css?version=35">
+<link rel="stylesheet" href="css/hobby-gallery.css?version=1">
+<style>
+.pager { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 28px; margin: 24px; }
+.pager .home { margin: 0; }
+</style>
+<link rel="stylesheet" href="css/mobile.css?version=1">
+<link rel="stylesheet" href="css/mobile-plain-bg.css?version=1">
+<link rel="stylesheet" href="css/mobile-no-boxes.css?version=1">
+</head>
+<body>
+<main class="page">
+  <div class="side-area">
+    <aside class="lace side">
+      <img class="pfp" src="assets/images/profile.jpg" alt="" onerror="this.style.visibility='hidden'">
+      <nav id="tabs"></nav>
+    </aside>
+  </div>
+
+  <section class="lace main">
+    <div class="inner">
+      <div id="collection">
+        <div id="filters"></div>
+        <div id="grid"></div>
+      </div>
+      <div id="details" hidden>
+        <button id="back" type="button">&larr; back</button>
+        <div class="top-row">
+          <div class="lace cover"><img id="dCover" alt=""></div>
+          <div class="lace info">
+            <h1 id="dTitle"></h1>
+            <p id="dMeta"></p>
+            <h2>synopsis &#9825;</h2>
+            <p id="dSynopsis"></p>
+          </div>
+        </div>
+        <div class="lace thoughts"><h2>my thoughts &#9825;</h2><p id="dReview"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <img class="mascot" src="img/mascot.png" alt="" onerror="this.remove()">
+</main>
+<nav class="pager">
+  <a class="home" href="hobby-collecting.html">&#8249; Collecting</a>
+  <a class="home" href="hobbies.html">&#9825; back to hobbies</a>
+  <a class="home" href="hobby-music.html">Music &#8250;</a>
+</nav>
+<script src="js/movie-posters.js?version=3"></script>
+<script src="js/movies.js?version=10"></script>
+<script src="js/cursor-trail.js?version=2.0"></script>
+</body>
+</html>
