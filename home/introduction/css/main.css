@@ -2314,12 +2314,8 @@ html[data-theme="dark"] .hm-chips span { background: #343135; border-color: #856
 html[data-theme="dark"] .navbar { border-width: 4px; border-image: none; background: #6f5a68; border-radius: 999px; box-shadow: none; }
 html[data-theme="dark"] .nav-links a { background: none; border: 0; border-radius: 0; }
 
-@property --mx   { syntax: "<length>"; inherits: false; initial-value: -999px; }
-@property --my   { syntax: "<length>"; inherits: false; initial-value: -999px; }
-@property --glow { syntax: "<number>"; inherits: false; initial-value: 0; }
 
 .navbar {
-  transition: --glow .35s ease;
   border: 4px solid transparent;
   border-image: none;
   border-radius: 999px;
@@ -2333,6 +2329,22 @@ html[data-theme="dark"] .nav-links a { background: none; border: 0; border-radiu
   border: 1.5px dashed var(--nav-ring);
   border-radius: 999px;
   pointer-events: none;
+}
+.navbar::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 999px;
+  pointer-events: none;
+  background-image: radial-gradient(circle 130px at center, rgba(236, 120, 160, .50) 0%, rgba(238, 157, 181, .26) 48%, rgba(238, 157, 181, 0) 100%);
+  background-repeat: no-repeat;
+  background-size: 260px 260px;
+  background-position: var(--mx, -999px) var(--my, -999px);
+  opacity: var(--glow, 0);
+  transition: opacity .35s ease;
+}
+html[data-theme="dark"] .navbar::after {
+  background-image: radial-gradient(circle 130px at center, rgba(232, 185, 205, .34) 0%, rgba(232, 185, 205, .16) 48%, rgba(232, 185, 205, 0) 100%);
 }
 .nav-links { position: relative; z-index: 1; gap: 2px 16px; }
 .nav-links a { position: relative; }
@@ -2361,10 +2373,6 @@ html[data-theme="dark"] .nav-links a.is-active::before { color: #e8b9cd; }
 .navbar {
   --nav-ring: rgba(201, 120, 138, .55);
   background:
-    radial-gradient(circle 130px at var(--mx) var(--my),
-      rgba(236, 120, 160, calc(var(--glow) * .50)) 0%,
-      rgba(238, 157, 181, calc(var(--glow) * .26)) 48%,
-      rgba(238, 157, 181, 0) 100%),
     linear-gradient(180deg, #fffdfe 0%, #fff3f7 100%);
   box-shadow: inset 0 -3px 8px rgba(184, 93, 115, .12), 0 10px 20px -10px rgba(184, 93, 115, .55);
 }
@@ -2387,10 +2395,6 @@ html[data-theme="dark"] .nav-links a.is-active::before { color: #e8b9cd; }
 html[data-theme="dark"] .navbar {
   --nav-ring: rgba(232, 185, 205, .42);
   background:
-    radial-gradient(circle 130px at var(--mx) var(--my),
-      rgba(232, 185, 205, calc(var(--glow) * .34)) 0%,
-      rgba(232, 185, 205, calc(var(--glow) * .16)) 48%,
-      rgba(232, 185, 205, 0) 100%),
     radial-gradient(120% 140% at 50% -40%, rgba(232, 185, 205, .20), transparent 60%),
     linear-gradient(180deg, #86707e 0%, #6f5a68 52%, #5d4a56 100%);
   box-shadow: inset 0 -3px 8px rgba(0, 0, 0, .18), 0 10px 20px -10px rgba(0, 0, 0, .65);
